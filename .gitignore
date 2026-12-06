@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# Colab / yerel çalıştırma çıktıları
+visdrone/
+egitim/
+runs/
+*.zip
+yolov8s.pt
